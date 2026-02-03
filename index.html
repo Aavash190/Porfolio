@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Aavash Tiwari | Portfolio</title>
+
+    <meta
+      name="description"
+      content="Aavash Tiwari is a Computer Engineering student and aspiring developer specializing in web and application development."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="about.css" />
+    <link rel="stylesheet" href="common.css" />
+    <link rel="stylesheet" href="contacts.css" />
+    <link rel="stylesheet" href="global.css" />
+    <link rel="stylesheet" href="footer.css" />
+    <link rel="stylesheet" href="hero.css" />
+    <link rel="stylesheet" href="sidebar.css" />
+    <link rel="stylesheet" href="skills.css" />
+    <link rel="stylesheet" href="emailsubmit.js" />
+    <link rel="stylesheet" href="script.js" />
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script>
+      emailjs.init("nl3sfKgJyV2sWP53z");
+    </script>
+    <script src="./js/emailsubmit.js"></script>
+  </head>
+
+  <body>
+    <nav class="sidebar" id="sidebar">
+      <i id="hamburger" class="fa-solid fa-bars sidebar_hamburger"></i>
+
+      <div class="sidebar_content">
+        <ul class="sidebar_list">
+          <li><a href="#hero">Home</a></li>
+          <br />
+          <li><a href="#about">About</a></li>
+          <br />
+          <li><a href="#skills">Skills</a></li>
+          <br />
+          <li><a href="#contactForm">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <section id="hero">
+        <div id="hero-text">
+          <h1>
+            <span id="typingText"></span><br />
+            <span class="name">Aavash Tiwari</span>
+          </h1>
+          <p class="hero_subtitle">
+            Computer Engineering Student & Developer
+          </p>
+        </div>
+
+        <div class="profile-image-container">
+          <img
+            src="aavash.jpeg"
+            alt="Aavash Tiwari"
+            class="profile-image"
+          />
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <p class="section_title">About Me</p>
+        <p class="section_subtitle">Who Am I?</p>
+
+        <p class="about_description">
+          <strong>I'm Aavash Tiwari,</strong> a Computer Engineering student who loves
+          turning ideas into functional websites.
+        </p>
+
+        <div class="about_skills">
+          <div class="about_skills_box">
+            <i class="fa-solid fa-terminal"></i>
+            <h3>C & C++</h3>
+          </div>
+
+          <div class="about_skills_box">
+            <i class="fa-brands fa-python"></i>
+            <h3>Java</h3>
+          </div>
+
+          <div class="about_skills_box">
+            <i class="fa-solid fa-robot"></i>
+            <h3>AI / ML</h3>
+          </div>
+
+          <div class="about_skills_box">
+            <i class="fa-solid fa-code"></i>
+            <h3>Web Development</h3>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div class="footer-container">
+        <div class="footer-item">
+          <h3>LOCATION</h3>
+          <p>Kathmandu, Nepal</p>
+        </div>
+
+        <div class="footer-item">
+          <h3>AROUND THE WEB</h3>
+          <div class="social-icons">
+            <a href="https://github.com/Sahilshrestha1298/MY-WEBSITE">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.facebook.com/sahil.shrestha.92872">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/t.h.e_s.a.h.i.l/">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-item">
+          <h3>ABOUT ME</h3>
+          <p>I love writing and coding.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Copyright &copy; Aavash Tiwari 2026</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script src="./emailsubmit.js"></script>
+  </body>
+</html>
+
